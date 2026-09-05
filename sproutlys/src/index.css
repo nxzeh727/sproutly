@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap");
+@import 'tailwindcss';
+
+:root {
+    font-family: "Nanum Pen Script", cursive;
+    background-color: #B4C9DC;
+    justify-content:center;
+    display:flex;
+    min-height: 100vh;
+    margin:0;
+    align-items:center;
+}
+
+.cardbox {
+    display:flex;
+    text-align: center;
+    flex-direction:column;
+    align-items: center;
+    background-color: #B4C9DC ;
+    border: 2px dashed #DFEBF2;
+    gap: 12px;
+    max-width: 55%;
+    max-height:50%;
+    margin: 120px;
+    border-radius: 3px;
+    box-shadow: 5px 5px #94b2cf;
+}
+
+
+.innerbox {
+    display: flex;
+    flex-direction:row;
+    align-items:stretch;
+    background-color: #DFEBF2;
+    margin: 5px;
+    min-width: 590px;
+    max-height: 45px;
+}
+
+.profile {
+    width:150px;
+    height:150px;
+
+}
+
+
+
+@font-face {
+
+    font-family: "honglei";
+    src: url(src/assets/honglei.ttf);
+}
+
+.cn {
+    font-family: 'honglei',cursive;
+}
+
+
+
+.start-button {
+    padding: 12px;
+    color: #DFEBF2;
+    border: 1px #DFEBF2;
+    border-radius: 8px;
+    background-color: #57abdc;
+    font-family: "Nanum Pen Script", cursive;
+}
+
+.padding {
+  padding: 10px;
+}
+
+.random-padding {
+  padding-top: 80px;
+  padding-left:60px;
+  padding-right:60px;
+  padding-bottom: 80px;
+}
+
+.text-thingy {
+  text-align: center; color:#DFEBF2
+}
+
+.box-thingy {
+  min-width: 600px; min-height: 400px;
+
+}
+
